@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Public domain film night: pick an old movie</title>
+<meta name="description" content="Can't decide what to watch? Pick from films of 1930 and earlier that are in the public domain in the United States, by genre, decade or luck.">
+<link rel="canonical" href="https://1-2-3-movies.github.io/">
+<meta property="og:title" content="Public domain film night">
+<meta property="og:description" content="A random picker for classic films from 1930 and earlier.">
+<meta property="og:url" content="https://1-2-3-movies.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%237d1128'/%3E%3Crect x='3' y='8' width='26' height='16' fill='%23f6f8f4'/%3E%3Cpath d='M6 13h20M6 19h14' stroke='%23161616' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Public domain film night</h1></header>
+<main>
+<section class="marquee" aria-label="Tonight's film">
+  <div class="board" aria-live="polite">
+    <p class="line small" id="over">Tonight</p>
+    <h2 id="title"></h2>
+    <p class="line" id="by"></p>
+    <p class="line small" id="kind"></p>
+  </div>
+  <p id="note"></p>
+  <div class="acts">
+    <button type="button" id="again" class="main">Pick another</button>
+    <a id="ia" target="_blank" rel="noopener">Search the Internet Archive</a>
+    <a id="wp" target="_blank" rel="noopener">Search Wikipedia</a>
+    <button type="button" id="seen" aria-pressed="false">Mark as seen</button>
+  </div>
+</section>
+<section class="programme">
+  <div class="filters">
+    <div><label for="genre">Genre</label><select id="genre"><option value="">Any genre</option></select></div>
+    <div><label for="decade">Decade</label><select id="decade"><option value="">Any decade</option></select></div>
+    <div><label for="sound">Sound</label><select id="sound"><option value="">Silent or talkie</option><option value="silent">Silent</option><option value="talkie">Talkie or part talkie</option></select></div>
+    <div><label for="q">Title or director</label><input id="q" type="search" autocomplete="off" maxlength="200"></div>
+    <label class="check"><input type="checkbox" id="hide"> Skip films I've seen</label>
+  </div>
+  <p id="count" role="status"></p>
+  <ul id="list"></ul>
+</section>
+<section class="notes">
+  <h2>Before you press play</h2>
+  <p>This page hosts no video. The links open search results, so check the year and director before you choose a copy.</p>
+  <p>Films published in the United States in 1930 or earlier have been in the public domain there since January 1, 2026 at the latest. That covers the original film. A later score, restoration, translation or re-edit can have its own copyright, and other countries use different rules.</p>
+  <p>There's no filter for length because these films survive in different cuts and play at different speeds. Some contain racist stereotypes and other material of their time.</p>
+</section>
+</main>
+<footer><p>Not connected to any streaming site, or to the Internet Archive or Wikipedia. Films you mark as seen are saved only in this browser.</p><p><a href="https://github.com/1-2-3-movies/1-2-3-movies.github.io">Code and corrections on GitHub</a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
