@@ -11,8 +11,16 @@
 <meta property="og:url" content="https://1-2-3-movies.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%237d1128'/%3E%3Crect x='3' y='8' width='26' height='16' fill='%23f6f8f4'/%3E%3Cpath d='M6 13h20M6 19h14' stroke='%23161616' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>1-2-3-movies</strong> <span>Pick a classic film from 1930 or earlier for tonight.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/1-2-3-movies/1-2-3-movies.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <header><h1>Public domain film night</h1></header>
 <main>
 <section class="marquee" aria-label="Tonight's film">
@@ -48,6 +56,34 @@
   <p>There's no filter for length because these films survive in different cuts and play at different speeds. Some contain racist stereotypes and other material of their time.</p>
 </section>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What is public domain film night?</h2><div>
+<p class="gd-lead">When a film’s copyright runs out, it enters the public domain and anyone may show it, share it or reuse it. In the United States that now covers films published in 1930 or earlier, including many famous silent comedies, horror films and early talkies.</p>
+<p>This page is a small picker for them. It holds 35 films, chosen with their year, director and genre. Press one button to get a suggestion, or narrow the list first. It then helps you search for a copy, because the page itself has no video.</p>
+<h3>Who it’s for</h3>
+<ul><li>Friends who can’t agree on what to watch</li><li>Teachers and film clubs looking for older titles</li><li>Anyone curious about silent film</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Narrow the draw</h3><p>Choose a genre, a decade, silent or talkie, or type a title or director.</p></li>
+<li><h3>Pick another</h3><p>The button chooses at random from whatever your filters leave.</p></li>
+<li><h3>Find a copy</h3><p>Open a search on the Internet Archive or read about the film on Wikipedia. Check the year and director match.</p></li>
+<li><h3>Mark it as seen</h3><p>Seen films are remembered in this browser, so you can skip them next time.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>A silent horror night</h3><p class="gd-l">You enter</p><pre tabindex="0">Genre: Horror
+Sound: Silent</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">The Cabinet of Dr. Caligari (1920)
+Nosferatu (1922)
+The Phantom of the Opera (1925)
+The Cat and the Canary (1927)</pre><p><a href="https://1-2-3-movies.github.io/#nosferatu-1922" target="_blank" rel="noopener">Open Nosferatu</a></p></div>
+<div class="gd-ex"><h3>You remember half of it</h3><p class="gd-l">You enter</p><pre tabindex="0">Search: keaton 1926</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">The General</pre><p>The search looks at titles, directors and years together, and accents don’t matter.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Can I watch the films here?</h3>
+<p>No. The buttons open search results on other sites, and those copies are not checked by this page.</p>
+<h3>Can I show one in public?</h3>
+<p>The original film is in the public domain in the United States. A newer score, restoration or translation may still be protected, and other countries have their own rules, so check the exact copy you plan to show.</p>
+<h3>How do I send someone a film?</h3>
+<p>Each film has its own address. Choose it, then copy the link from your browser.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Not connected to any streaming site, or to the Internet Archive or Wikipedia. Films you mark as seen are saved only in this browser.</p><p><a href="https://github.com/1-2-3-movies/1-2-3-movies.github.io">Code and corrections on GitHub</a></p></footer>
 <script type="module" src="app.js"></script>
 </body>
